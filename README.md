@@ -105,3 +105,7 @@ pnpm start
 pnpm check
 pnpm test
 ```
+
+## Attribution
+
+Ripple Next builds on [Ripple](https://github.com/TopMyster/Ripple) by [TopMyster](https://github.com/TopMyster), the original cross-platform Dynamic Island project this work grew from. Thanks for creating it and sharing it under the MIT License.
