@@ -105,3 +105,7 @@ pnpm start
 pnpm check
 pnpm test
 ```
+
+## 致謝與署名
+
+Ripple Next 源自 [TopMyster](https://github.com/TopMyster) 的 [Ripple](https://github.com/TopMyster/Ripple)——本專案正是從這個跨平台靈動島原作發展而來的。感謝原作者的創作，並以 MIT 授權開源分享。
