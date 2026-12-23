@@ -105,3 +105,7 @@ pnpm start
 pnpm check
 pnpm test
 ```
+
+## 謝辞
+
+Ripple Next は、[TopMyster](https://github.com/TopMyster) さんの [Ripple](https://github.com/TopMyster/Ripple) を源流としています。本プロジェクトは、このクロスプラットフォーム Dynamic Island の原作から発展しました。原作者の創作と、MIT ライセンスでの公開に感謝します。
